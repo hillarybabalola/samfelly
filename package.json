@@ -1,0 +1,22 @@
+{
+  "name": "samfelly-homework-help",
+  "version": "1.0.0",
+  "description": "Afterschool homework help non-profit organization website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["homework", "education", "nonprofit"],
+  "author": "Samfelly",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.9"
+  }
+}

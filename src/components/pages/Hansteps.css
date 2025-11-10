@@ -1,0 +1,509 @@
+.hansteps-page {
+  animation: fadeIn 0.8s ease-in;
+}
+
+.hansteps-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.partnership-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.page-title {
+  font-size: 3rem;
+  font-family: 'Indie Flower', cursive;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.brand-hansteps {
+  color: #ff9800;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.connector {
+  color: #66bb6a;
+  font-size: 2.5rem;
+  animation: pulse 2s infinite;
+}
+
+.brand-samfelly {
+  color: #4caf50;
+  animation: slideInRight 0.8s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #43a047;
+  font-weight: 500;
+}
+
+.intro-section {
+  margin: 3rem 0;
+}
+
+.intro-card {
+  background: linear-gradient(135deg, rgba(255, 152, 0, 0.1) 0%, rgba(76, 175, 80, 0.1) 100%);
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 2px solid #c8e6c9;
+  text-align: center;
+}
+
+.intro-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: bounce 2s infinite;
+}
+
+.intro-card h2 {
+  font-size: 2rem;
+  color: #1b5e20;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.intro-card p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #2e7d32;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.highlights-section {
+  margin: 4rem 0;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  color: #1b5e20;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-family: 'Indie Flower', cursive;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.highlight-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #c8e6c9;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.highlight-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(102, 187, 106, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.highlight-card:hover::before {
+  left: 100%;
+}
+
+.highlight-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(76, 175, 80, 0.2);
+  border-color: #66bb6a;
+}
+
+.highlight-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.highlight-card h3 {
+  font-size: 1.4rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.highlight-card p {
+  color: #388e3c;
+  line-height: 1.6;
+}
+
+.process-section {
+  margin: 4rem 0;
+}
+
+.process-intro {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #43a047;
+  margin-bottom: 3rem;
+}
+
+.steps-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.step-item.hovered {
+  transform: translateX(10px);
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+
+.step-item:hover .step-number {
+  transform: scale(1.2);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.step-content {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #c8e6c9;
+  transition: all 0.3s ease;
+}
+
+.step-item:hover .step-content {
+  background: white;
+  border-color: #66bb6a;
+  box-shadow: 0 6px 15px rgba(76, 175, 80, 0.15);
+}
+
+.step-content h3 {
+  font-size: 1.4rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.step-content p {
+  color: #388e3c;
+  line-height: 1.6;
+}
+
+.step-connector {
+  position: absolute;
+  left: 30px;
+  top: 70px;
+  width: 2px;
+  height: calc(100% + 2rem);
+  background: linear-gradient(to bottom, #c8e6c9, #e8f5e9);
+}
+
+.impact-section {
+  margin: 4rem 0;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.impact-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #c8e6c9;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(76, 175, 80, 0.2);
+}
+
+.impact-visual {
+  margin-bottom: 1.5rem;
+}
+
+.progress-ring {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.progress-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.progress-bg {
+  fill: none;
+  stroke: #e8f5e9;
+  stroke-width: 8;
+}
+
+.progress-fill {
+  fill: none;
+  stroke: url(#gradient);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  animation: fillProgress 2s ease-out forwards;
+}
+
+@keyframes fillProgress {
+  from {
+    stroke-dashoffset: 283;
+  }
+}
+
+.progress-ring svg .progress-fill {
+  stroke: #66bb6a;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4caf50;
+  font-family: 'Indie Flower', cursive;
+}
+
+.impact-card h3 {
+  font-size: 1.4rem;
+  color: #2e7d32;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.impact-card p {
+  color: #388e3c;
+  line-height: 1.6;
+}
+
+.testimonial-section {
+  margin: 4rem 0;
+}
+
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background: linear-gradient(135deg, rgba(102, 187, 106, 0.05) 0%, rgba(76, 175, 80, 0.02) 100%);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 2px solid #c8e6c9;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(76, 175, 80, 0.15);
+}
+
+.quote-icon {
+  font-size: 4rem;
+  color: #c8e6c9;
+  font-family: Georgia, serif;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.testimonial-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #2e7d32;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.author-emoji {
+  font-size: 2.5rem;
+}
+
+.author-name {
+  font-weight: 700;
+  color: #1b5e20;
+  font-size: 1rem;
+}
+
+.author-grade {
+  font-size: 0.9rem;
+  color: #43a047;
+}
+
+.cta-section {
+  margin: 4rem 0 2rem;
+}
+
+.cta-banner {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 50%, #66bb6a 100%);
+  padding: 3rem;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 12px 30px rgba(76, 175, 80, 0.3);
+}
+
+.cta-banner h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  font-family: 'Indie Flower', cursive;
+}
+
+.cta-banner p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+}
+
+.cta-button {
+  background: white;
+  color: #ff9800;
+  border: none;
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button .arrow {
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .brand-hansteps,
+  .brand-samfelly {
+    font-size: 2rem;
+  }
+
+  .connector {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .highlights-grid,
+  .impact-grid,
+  .testimonial-container {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-timeline {
+    padding-left: 0;
+  }
+
+  .step-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .step-connector {
+    display: none;
+  }
+}
